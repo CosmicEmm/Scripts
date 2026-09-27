@@ -100,12 +100,19 @@ fetch_channel_to_sheet(
 )
 
 fetch_channel_to_sheet(
+    channel_url="https://www.youtube.com/user/NOVAonline/videos",
+    channel_name="NOVA PBS",
+    n_videos=5,
+    output_excel="dunya_channels.xlsx"
+)
+'''
+fetch_channel_to_sheet(
     channel_url="https://www.youtube.com/@SabineHossenfelder/videos",
     channel_name="Sabine Hossenfelder",
     n_videos=5,
     output_excel="dunya_channels.xlsx"
 )
-
+'''
 fetch_channel_to_sheet(
     channel_url="https://www.youtube.com/@DrBecky/videos",
     channel_name="Dr. Becky",
@@ -119,21 +126,22 @@ fetch_channel_to_sheet(
     n_videos=5,
     output_excel="dunya_channels.xlsx"
 )
-
+'''
 fetch_channel_to_sheet(
     channel_url="https://www.youtube.com/@CalNewportMedia/videos",
     channel_name="Cal Newport",
     n_videos=5,
     output_excel="dunya_channels.xlsx"
 )
-
+'''
+'''
 fetch_channel_to_sheet(
     channel_url="https://www.youtube.com/@hubermanlab/videos",
     channel_name="Huberman Lab",
     n_videos=5,
     output_excel="dunya_channels.xlsx"
 )
-
+'''
 fetch_channel_to_sheet(
     channel_url="https://www.youtube.com/@BTghazwa/videos",
     channel_name="Syed Zaid Zaman Hamid",
@@ -160,14 +168,14 @@ fetch_channel_to_sheet(
     n_videos=5,
     output_excel="dunya_channels.xlsx"
 )
-
+'''
 fetch_channel_to_sheet(
     channel_url="https://www.youtube.com/@TuckerCarlson/videos",
     channel_name="Tucker Carlson",
     n_videos=5,
     output_excel="dunya_channels.xlsx"
 )
-
+'''
 fetch_channel_to_sheet(
     channel_url="https://www.youtube.com/@aiexplained-official/videos",
     channel_name="AI Explained",
