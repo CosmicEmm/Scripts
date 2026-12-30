@@ -149,13 +149,6 @@ fetch_channel_to_sheet(
 )
 
 fetch_channel_to_sheet(
-    channel_url="https://www.youtube.com/@thehomeinstitute/videos",
-    channel_name="The Home Institute",
-    n_videos=5,
-    output_excel="all_channels.xlsx"
-)
-
-fetch_channel_to_sheet(
     channel_url="https://www.youtube.com/@SafinaSociety/videos",
     channel_name="Safina Society",
     n_videos=5,
@@ -200,6 +193,13 @@ fetch_channel_to_sheet(
 fetch_channel_to_sheet(
     channel_url="https://www.youtube.com/@SheikhImranHosein/videos",
     channel_name="Sheikh Imran Hosein",
+    n_videos=5,
+    output_excel="all_channels.xlsx"
+)
+
+fetch_channel_to_sheet(
+    channel_url="https://www.youtube.com/@FreeQuranEducation/videos",
+    channel_name="FQE",
     n_videos=5,
     output_excel="all_channels.xlsx"
 )
